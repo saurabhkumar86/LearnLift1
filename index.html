@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LEARNLIFT — Learn Today. Lead Tomorrow.</title>
+  <meta name="description" content="LEARNLIFT is a smart digital learning and student development platform for Classes 6, 7, and 8 featuring lessons, YouTube lectures, quizzes, and a day-wise study planner with alarms." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232e162b'%3E%3Crect width='24' height='24' rx='6' fill='%23cf8b9d'/%3E%3Cpath d='M12 4L4 8l8 4 8-4-8-4zm-8 8l8 4 8-4m-16 4l8 4 8-4' stroke='%232e162b' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Root Application Container -->
+  <div id="app"></div>
+
+  <!-- Alarm Ringing Modal -->
+  <div id="alarm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="alarm-modal-title">
+    <div class="modal-box alarm-ringing-pulse" style="text-align:center;">
+      <div style="font-size:3rem; margin-bottom:8px;">⏰</div>
+      <h2 id="alarm-modal-title" style="margin-bottom:6px;">Study Alarm!</h2>
+      <p id="alarm-modal-subject" class="badge badge-plum" style="margin-bottom:10px;">Subject</p>
+      <p id="alarm-modal-task" style="font-size:1.05rem; font-weight:600; color:var(--deep-plum); margin-bottom:6px;"></p>
+      <p id="alarm-modal-time" style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:22px;"></p>
+      <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+        <button id="alarm-snooze-btn" class="btn btn-secondary">Snooze 5 min</button>
+        <button id="alarm-dismiss-btn" class="btn btn-primary">Start Studying</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Generic Modal (Forgot Password / Edit Profile) -->
+  <div id="generic-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-box" id="generic-modal-content"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts (works both on file:// and HTTP servers) -->
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/alarm.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
